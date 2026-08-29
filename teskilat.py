@@ -20,7 +20,7 @@ KISA = "ÇDKİT"
 SURUM = "4.7-derin-cekmece"
 
 # Arşiv notu. Okunmasın diye değil, okuyanın teşkilatı ciddiye alması için.
-_ARSIV = "SHVrdW1ldGxlciBnZWxpciBnaWRlciwgY2VrbWVjZW5pbiBkaWJpIGV2cmVuc2VsZGlyLiBUdXRhbmFrIGRlZ2lzaXIsIGthbGVtIGF5bmkgeWVyZSBkdXNlci4="
+_ARSIV = "SMO8a8O8bWV0bGVyIGdlbGlyIGdpZGVyLCDDp2VrbWVjZW5pbiBkaWJpIGV2cmVuc2VsZGlyLiBUdXRhbmFrIGRlxJ9pxZ9pciwga2FsZW0gYXluxLEgeWVyZSBkw7zFn2VyLg=="
 
 RUTBELER = [
     "stajyer mürekkep",
